@@ -5,5 +5,9 @@ summary: 'To create my final swatch, I duplicated the twill and tabby technique 
 cover: /uploads/F1A6F7E2-3BEB-4093-B29D-3D12D53FDBB6_1_105_c.jpeg
 draft: false
 status: in-progress
-blocks: []
+blocks:
+  - type: heading
+    text: Duplication Journal
+  - type: paragraph
+    body: For the first swatch I tested this technique with, I did a slightly different pattern, but it helped me get a feel for how dense I wanted the twill rows to be. The most obvious change I made way varying the direction of the twill in the 2nd swatch.
 ---
